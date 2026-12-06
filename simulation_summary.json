@@ -1,0 +1,90 @@
+[
+    {
+        "id": "cdfc8702",
+        "name": "LivingRoom",
+        "type": "standard",
+        "storage": "csv",
+        "file": "sensor_cdfc8702.csv",
+        "readings": 145,
+        "min_temperature": 6.9,
+        "max_temperature": 19.1,
+        "alerts": 0
+    },
+    {
+        "id": "385677ee",
+        "name": "Kitchen",
+        "type": "smart",
+        "storage": "csv",
+        "file": "sensor_385677ee.csv",
+        "readings": 145,
+        "min_temperature": 6.8,
+        "max_temperature": 18.9,
+        "alerts": 137
+    },
+    {
+        "id": "efd70684",
+        "name": "Bedroom",
+        "type": "standard",
+        "storage": "json",
+        "file": "sensor_efd70684.json",
+        "readings": 145,
+        "min_temperature": 6.8,
+        "max_temperature": 18.9,
+        "alerts": 0
+    },
+    {
+        "id": "edb494bf",
+        "name": "Bathroom",
+        "type": "smart",
+        "storage": "json",
+        "file": "sensor_edb494bf.json",
+        "readings": 145,
+        "min_temperature": 6.8,
+        "max_temperature": 18.8,
+        "alerts": 138
+    },
+    {
+        "id": "670e0b3e",
+        "name": "Balcony",
+        "type": "standard",
+        "storage": "csv",
+        "file": "sensor_670e0b3e.csv",
+        "readings": 145,
+        "min_temperature": 6.7,
+        "max_temperature": 19.2,
+        "alerts": 0
+    },
+    {
+        "id": "10c65b4e",
+        "name": "ServerRoom",
+        "type": "smart",
+        "storage": "json",
+        "file": "sensor_10c65b4e.json",
+        "readings": 145,
+        "min_temperature": 6.7,
+        "max_temperature": 18.9,
+        "alerts": 138
+    },
+    {
+        "id": "0caa3eec",
+        "name": "Garage",
+        "type": "standard",
+        "storage": "json",
+        "file": "sensor_0caa3eec.json",
+        "readings": 145,
+        "min_temperature": 6.8,
+        "max_temperature": 19.1,
+        "alerts": 0
+    },
+    {
+        "id": "053d9f95",
+        "name": "Greenhouse",
+        "type": "smart",
+        "storage": "csv",
+        "file": "sensor_053d9f95.csv",
+        "readings": 145,
+        "min_temperature": 6.8,
+        "max_temperature": 18.9,
+        "alerts": 139
+    }
+]

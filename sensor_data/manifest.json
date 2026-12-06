@@ -1,0 +1,64 @@
+{
+    "start": "2026-11-20T00:00",
+    "end": "2026-11-23T00:00",
+    "steps": 145,
+    "seed": 20,
+    "sensors": [
+        {
+            "id": "cdfc8702",
+            "name": "LivingRoom",
+            "type": "standard",
+            "storage": "csv",
+            "file": "sensor_cdfc8702.csv"
+        },
+        {
+            "id": "385677ee",
+            "name": "Kitchen",
+            "type": "smart",
+            "storage": "csv",
+            "file": "sensor_385677ee.csv"
+        },
+        {
+            "id": "efd70684",
+            "name": "Bedroom",
+            "type": "standard",
+            "storage": "json",
+            "file": "sensor_efd70684.json"
+        },
+        {
+            "id": "edb494bf",
+            "name": "Bathroom",
+            "type": "smart",
+            "storage": "json",
+            "file": "sensor_edb494bf.json"
+        },
+        {
+            "id": "670e0b3e",
+            "name": "Balcony",
+            "type": "standard",
+            "storage": "csv",
+            "file": "sensor_670e0b3e.csv"
+        },
+        {
+            "id": "10c65b4e",
+            "name": "ServerRoom",
+            "type": "smart",
+            "storage": "json",
+            "file": "sensor_10c65b4e.json"
+        },
+        {
+            "id": "0caa3eec",
+            "name": "Garage",
+            "type": "standard",
+            "storage": "json",
+            "file": "sensor_0caa3eec.json"
+        },
+        {
+            "id": "053d9f95",
+            "name": "Greenhouse",
+            "type": "smart",
+            "storage": "csv",
+            "file": "sensor_053d9f95.csv"
+        }
+    ]
+}
